@@ -19,6 +19,9 @@ bin/%$(EXT): exercices/%.c | bin
 bin:
 	mkdir -p bin
 
+ex%: bin/ex%$(EXT)
+	@echo "Exercice $* compile : bin/ex$*$(EXT)"
+
 clean:
 	rm -rf bin
 
