@@ -3,16 +3,17 @@ Traduction en langage C des exercices de la fiche d’algorithmique n°1.
 OpenMind Academy- Promotion 2026-2027- Instructeur : M. Divad
 
 ## Compilation
-make
-make ex07
-make clean
-compile tous les exercices
-compile uniquement l’exercice 7
-supprime les executables
+- `make` - compile tous les exercices
+- `make ex07` - compile uniquement l’exercice 7
+- `make clean` - supprime les executables
+
+
 Sous Windows avec MinGW, utilisez mingw32-make a la place de make.
+
 ## Execution
-./bin/ex07
-.\bin\ex07
+- `./bin/ex07`  - (Git Bash)
+- `.\bin\ex07` - (Powershell)
+
 ## Avancement
 | N° | Exercice | Etat | lot |
 |---|---|----|---|
