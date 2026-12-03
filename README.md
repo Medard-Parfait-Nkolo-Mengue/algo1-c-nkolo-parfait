@@ -26,6 +26,7 @@ Sous Windows avec MinGW, utilisez mingw32-make a la place de make.
 | probleme |  solution |
 |--|--|
 | Au niveau du scanf, entrer une valeur qui n'est pas du type scanne, le programme tourne en boucle infini | verifier le retour du scanf (```0``` ou ```1```) et retourner 1 si le scan se produit mal |
+| les reels s'affichent avec plusieurs chiffrees apres la virgule, meme si ce ne sont que des zeros | ajouter %.2 pour limiter a 2 decimals apres la vigule |
 
 ## Auteur
 Nkolo Parfait - @Medard-Parfait-Nkolo-Mengue
