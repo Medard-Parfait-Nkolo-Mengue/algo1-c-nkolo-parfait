@@ -2,6 +2,28 @@
 Traduction en langage C des exercices de la fiche d’algorithmique n°1.
 OpenMind Academy- Promotion 2026-2027- Instructeur : M. Divad
 
+## Compilation
+make
+make ex07
+make clean
+compile tous les exercices
+compile uniquement l’exercice 7
+supprime les executables
+Sous Windows avec MinGW, utilisez mingw32-make a la place de make.
+## Execution
+./bin/ex07
+.\bin\ex07
+## Avancement
+| N° | Exercice | Etat | lot |
+|---|---|----|---|
+| 01 | place dans le car | termine | 1 |
+| 02 | la meilleure offre | termine | 1 |
+| 03 | retrait mobile money | termine | 1 |
+| 04 | age et categorie | termine | 1 |
+| 05 | | |
+
+## Difficultes rencontrees
+Les principales difficultes et la facon dont vous les avez resolues.
 
 ## Auteur
 Nkolo Parfait - @Medard-Parfait-Nkolo-Mengue
