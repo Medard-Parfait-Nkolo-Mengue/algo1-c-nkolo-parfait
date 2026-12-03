@@ -17,13 +17,13 @@ int main(void)
     double total;
 
     printf("Solde : ");
-    if (scanf("%lf", &solde) != 1)
+    if (scanf("%.2lf", &solde) != 1)
     {
         printf("Erreur : saisie invalide.\n");
         return 1;
     }
     printf("Montant a retirer : ");
-    if (scanf("%lf", &montant) != 1)
+    if (scanf("%.2lf", &montant) != 1)
     {
         printf("Erreur : saisie invalide.\n");
         return 1;
@@ -37,13 +37,13 @@ int main(void)
     total = montant + frais;
     if (total <= solde)
     {
-        printf("Frais : %lf FCFA\n", frais);
-        printf("Nouveau solde : %lf FCFA\n", solde - total);
+        printf("Frais : %.2lf FCFA\n", frais);
+        printf("Nouveau solde : %.2lf FCFA\n", solde - total);
     }
     else
     {
         printf("Solde insuffisant\n");
-        printf("Il manque %lf FCFA\n", total - solde);
+        printf("Il manque %.2lf FCFA\n", total - solde);
     }
     return 0;
 }
