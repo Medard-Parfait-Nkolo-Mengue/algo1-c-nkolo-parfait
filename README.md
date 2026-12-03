@@ -23,7 +23,9 @@ Sous Windows avec MinGW, utilisez mingw32-make a la place de make.
 | 05 | | |
 
 ## Difficultes rencontrees
-Les principales difficultes et la facon dont vous les avez resolues.
+| probleme |  solution |
+|--|--|
+| Au niveau du scanf, entrer une valeur qui n'est pas du type scanne, le programme tourne en boucle infini | verifier le retour du scanf (```0``` ou ```1```) et retourner 1 si le scan se produit mal |
 
 ## Auteur
 Nkolo Parfait - @Medard-Parfait-Nkolo-Mengue
