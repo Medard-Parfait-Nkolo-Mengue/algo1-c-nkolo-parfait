@@ -4,8 +4,10 @@ LDLIBS = -lm
 
 ifeq ($(OS),Windows_NT)
 EXT = .exe
+RM = rmdir /s /q 
 else
 EXT =
+RM = rm -rf 
 endif
 
 SOURCES = $(wildcard exercices/ex*.c)
@@ -23,6 +25,6 @@ ex%: bin/ex%$(EXT)
 	@echo "Exercice $* compile : bin/ex$*$(EXT)"
 
 clean:
-	rm -rf bin
+	$(RM) -rf bin
 
 .PHONY: all clean
