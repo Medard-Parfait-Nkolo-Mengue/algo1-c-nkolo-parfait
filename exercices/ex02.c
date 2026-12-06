@@ -13,13 +13,13 @@ int main(void)
     double prix_b;
 
     printf("Prix boutique A : ");
-    if (scanf("%2lf", &prix_a) != 1)
+    if (scanf("%lf", &prix_a) != 1)
     {
         printf("Erreur : saisie invalide.\n");
         return 1;
     }
     printf("Prix boutique B : ");
-    if (scanf("%2lf", &prix_b) != 1)
+    if (scanf("%lf", &prix_b) != 1)
     {
         printf("Erreur : saisie invalide.\n");
         return 1;

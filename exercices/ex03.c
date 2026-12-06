@@ -17,13 +17,13 @@ int main(void)
     double total;
 
     printf("Solde : ");
-    if (scanf("%2lf", &solde) != 1)
+    if (scanf("%lf", &solde) != 1)
     {
         printf("Erreur : saisie invalide.\n");
         return 1;
     }
     printf("Montant a retirer : ");
-    if (scanf("%2lf", &montant) != 1)
+    if (scanf("%lf", &montant) != 1)
     {
         printf("Erreur : saisie invalide.\n");
         return 1;
